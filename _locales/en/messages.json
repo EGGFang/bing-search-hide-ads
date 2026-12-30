@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Bing Search: Hide Ads"
+  },
+  "extShortName": {
+    "message": "Hide Bing Ads"
+  },
+  "extDescription": {
+    "message": "Hides sponsored sites and product ads on Bing Search. Regular results stay."
+  }
+}

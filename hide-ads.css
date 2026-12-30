@@ -1,0 +1,6 @@
+/* This result type includes both text ads and paid product carousels. */
+li.b_ad,
+#b_adTop,
+#b_adBottom {
+  display: none !important;
+}

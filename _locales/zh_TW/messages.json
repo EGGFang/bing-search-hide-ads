@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Bing 搜尋－隱藏廣告"
+  },
+  "extShortName": {
+    "message": "Bing 隱藏廣告"
+  },
+  "extDescription": {
+    "message": "隱藏 Bing 搜尋結果中的贊助網站與商品廣告，保留一般結果。"
+  }
+}
